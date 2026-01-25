@@ -7,3 +7,4 @@ torchvision
 ultralytics
 joblib
 pandas
+sklearn
