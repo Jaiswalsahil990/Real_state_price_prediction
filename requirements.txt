@@ -6,3 +6,4 @@ torch
 torchvision
 ultralytics
 joblib
+pandas
